@@ -15,34 +15,24 @@
  */
 
 class Solution {
-
     int count = 0;
     int result = 0;
-
     public int kthSmallest(TreeNode root, int k) {
 
         inorder(root, k);
 
         return result;
     }
-
     public void inorder(TreeNode root, int k) {
-
         if (root == null) {
             return;
         }
-
         inorder(root.left, k);
-
-        // Step 2: Visit root
-        count++;
-
-        if (count == k) {
+    count++;
+ if (count == k) {
             result = root.val;
             return;
         }
-
-        // Step 3: Visit right subtree
-        inorder(root.right, k);
+     inorder(root.right, k);
     }
 }
