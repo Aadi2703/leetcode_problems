@@ -6,7 +6,6 @@ if(nums[slow] != nums[fast]){
     slow++;
     nums[slow] = nums[fast];
 }
-
         }
         return slow+1;
     }
